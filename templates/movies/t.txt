@@ -1,0 +1,4 @@
+features of django:-
+model->tables
+view->function
+templates->html and css files
